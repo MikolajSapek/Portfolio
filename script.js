@@ -505,6 +505,36 @@ const chapters = {
             'IMG_9084.jpg',
             'IMG_9086.jpg'
         ])
+    },
+    // Galeria i animacja są w index.html (#denmark) i denmark.js; tu dane do spisu albumów i preloadingu
+    'denmark': {
+        title: 'Denmark',
+        count: 20,
+        date: '',
+        description: '',
+        folder: 'denmark',
+        photos: getPhotosFromFolder('denmark', [
+            'dune-ridge.webp',
+            'verdens-ende.webp',
+            'ferry.webp',
+            'barley.webp',
+            'barley-portrait.webp',
+            'steel.webp',
+            'fish.webp',
+            'horses-herd.webp',
+            'horses-three.webp',
+            'beach-road.webp',
+            'beach-cars.webp',
+            'walkers.webp',
+            'dune-back.webp',
+            'dune-climb.webp',
+            'harbour.webp',
+            'dune-path.webp',
+            'shore-crowd.webp',
+            'lagoon.webp',
+            'wind.webp',
+            'dome-bw.webp'
+        ])
     }
 };
 
@@ -553,7 +583,8 @@ const albumOrder = [
     'collections', // Namibia (horizontal-gallery-section)
     'dead-sea',    // Balkans
     'closing',     // Philippines
-    'horizon'      // Maroko
+    'horizon',     // Maroko
+    'denmark'      // Denmark
 ];
 
 // Cache dla załadowanych obrazów (preloading)
@@ -1381,6 +1412,9 @@ function initAlbumsPreview() {
     albumsMarkup += `
         <a href="#horizontal-gallery-section" class="album-item" data-album="collections" data-index="${currentIndex}">
             Namibia <span class="album-count">(30)</span>
+        </a>
+        <a href="#denmark" class="album-item" data-album="denmark" data-index="${currentIndex + 1}">
+            ${chapters.denmark.title} <span class="album-count">(${chapters.denmark.count})</span>
         </a>
     `;
 

@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exposition - A Photo Anthology</title>
-    <link rel="stylesheet" href="styles.css?v=20261005b">
+    <link rel="stylesheet" href="styles.css?v=20261223">
+    <link rel="stylesheet" href="denmark.css?v=20261223d">
     <!-- GSAP ScrollTrigger -->
     <script src="assets/js/gsap.min.js"></script>
     <script src="assets/js/ScrollTrigger.min.js"></script>
@@ -19,7 +20,7 @@
                         <span class="logo-name">Exposition</span>
                     </a>
                     <a href="#menu" class="nav-link">
-                        <img src="Gemini_Generated_Image_8lvyk68lvyk68lvy (1).png" alt="Portfolio" class="menu-icon">
+                        <svg class="menu-signature" viewBox="62 30 548 140" role="img" aria-label="Albums"><path d="M 463 160 L 478 40 L 493 100 L 538 40 L 553 100 L 73 100 L 433 100 L 598 40 L 73 100 L 118 40 L 178 40 L 553 100 L 133 100 L 73 100 L 598 40 L 178 40 L 493 100" /></svg>
                     </a>
                 </div>
             </nav>
@@ -103,6 +104,10 @@
                 <a href="#horizontal-gallery-section" class="menu-item">
                     <h2>Namibia</h2>
                     <span class="menu-count">(30)</span>
+                </a>
+                <a href="#denmark" class="menu-item">
+                    <h2>Denmark</h2>
+                    <span class="menu-count">(20)</span>
                 </a>
             </div>
         </div>
@@ -283,6 +288,38 @@
         </div>
     </section>
 
+    <!-- Denmark: letters make room for passing photos, click opens the lightbox (denmark.js, denmark.css) -->
+    <section id="denmark" class="denmark-album" aria-label="Denmark">
+        <div class="denmark-track" data-drift>
+            <div class="drift-stage">
+                <div class="album-badge-stamp">
+                    <img src="poststamp/denmark-1895-8-ore.webp" alt="Denmark stamp" width="360" height="404">
+                </div>
+                <h2 class="drift-text"><span class="drift-line">This is the Denmark</span> <span class="drift-line">you don’t know yet</span></h2>
+                <button type="button" class="drift-photo" data-full="denmark/verdens-ende.webp"><img src="denmark/verdens-ende.webp" srcset="denmark/verdens-ende-640.webp 424w, denmark/verdens-ende.webp 1061w" sizes="(width < 600px) 75vw, 42vw" alt="Man in red sunglasses next to a red road sign that reads Verdens Ende" width="1061" height="1600" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/horses-herd.webp"><img src="denmark/horses-herd.webp" srcset="denmark/horses-herd-640.webp 640w, denmark/horses-herd.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Herd of horses grazing in tall grass below the dunes" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/beach-road.webp"><img src="denmark/beach-road.webp" srcset="denmark/beach-road-640.webp 424w, denmark/beach-road.webp 1061w" sizes="(width < 600px) 75vw, 42vw" alt="Cars driving in both directions on a wide sandy beach under a cliff" width="1061" height="1600" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/ferry.webp"><img src="denmark/ferry.webp" srcset="denmark/ferry-640.webp 640w, denmark/ferry.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Ferry deck with a white gate and a Danish sign, a sailing boat with dark red sails behind it" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/barley.webp"><img src="denmark/barley.webp" srcset="denmark/barley-640.webp 640w, denmark/barley.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Green barley field bending in the wind under a clear blue sky" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/dune-ridge.webp"><img src="denmark/dune-ridge.webp" srcset="denmark/dune-ridge-640.webp 640w, denmark/dune-ridge.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Four people on the edge of a huge bare dune under heavy clouds" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/wind.webp"><img src="denmark/wind.webp" srcset="denmark/wind-640.webp 640w, denmark/wind.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Woman in a white jacket on the beach, wind blowing hair across her face" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/steel.webp"><img src="denmark/steel.webp" srcset="denmark/steel-640.webp 640w, denmark/steel.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Low three-armed sculpture of rusted steel on grass above the water" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/dune-back.webp"><img src="denmark/dune-back.webp" srcset="denmark/dune-back-640.webp 424w, denmark/dune-back.webp 1061w" sizes="(width < 600px) 75vw, 42vw" alt="Man in a pale shirt seen from behind, looking across an empty plain of sand" width="1061" height="1600" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/walkers.webp"><img src="denmark/walkers.webp" srcset="denmark/walkers-640.webp 640w, denmark/walkers.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Two people and three brown dogs walking along a windy beach" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/barley-portrait.webp"><img src="denmark/barley-portrait.webp" srcset="denmark/barley-portrait-640.webp 424w, denmark/barley-portrait.webp 1061w" sizes="(width < 600px) 75vw, 42vw" alt="Woman in a denim jacket and white dress walking through tall barley with her arms open" width="1061" height="1600" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/fish.webp"><img src="denmark/fish.webp" srcset="denmark/fish-640.webp 640w, denmark/fish.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Fish skeleton sculpture made of metal bars above a small harbour basin" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/horses-three.webp"><img src="denmark/horses-three.webp" srcset="denmark/horses-three-640.webp 640w, denmark/horses-three.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Three horses grazing in a meadow with sand dunes behind them" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/beach-cars.webp"><img src="denmark/beach-cars.webp" srcset="denmark/beach-cars-640.webp 640w, denmark/beach-cars.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Vans on the beach between the waves and the dunes, with a concrete bunker in the surf" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/harbour.webp"><img src="denmark/harbour.webp" srcset="denmark/harbour-640.webp 640w, denmark/harbour.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Woman crossing a harbour quay with yachts, cranes and red wooden warehouses" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/dune-climb.webp"><img src="denmark/dune-climb.webp" srcset="denmark/dune-climb-640.webp 640w, denmark/dune-climb.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="People climbing barefoot up a large sand dune" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/lagoon.webp"><img src="denmark/lagoon.webp" srcset="denmark/lagoon-640.webp 640w, denmark/lagoon.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="People resting on a sandbar between dark water and green waves" width="1600" height="1093" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/dune-path.webp"><img src="denmark/dune-path.webp" srcset="denmark/dune-path-640.webp 640w, denmark/dune-path.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Sandy path through green dunes leading to the sea" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/shore-crowd.webp"><img src="denmark/shore-crowd.webp" srcset="denmark/shore-crowd-640.webp 640w, denmark/shore-crowd.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="Long line of people walking along the shore towards the tip of a beach" width="1600" height="1050" loading="lazy" decoding="async"></button>
+                <button type="button" class="drift-photo" data-full="denmark/dome-bw.webp"><img src="denmark/dome-bw.webp" srcset="denmark/dome-bw-640.webp 640w, denmark/dome-bw.webp 1600w" sizes="(width < 600px) 75vw, 42vw" alt="The same couple under the dome in black and white, the opening looking like a moon" width="1600" height="1200" loading="lazy" decoding="async"></button>
+            </div>
+        </div>
+    </section>
+
     <div id="lightbox" class="lightbox" aria-hidden="true">
         <div class="lightbox-backdrop"></div>
         <div class="lightbox-body" role="dialog" aria-modal="true">
@@ -300,7 +337,7 @@
                     <img src="chicago/IMG_8001.jpg" alt="Coastal scene" class="footer-image">
                     <div class="footer-overlay-box">
                         <div class="footer-overlay-text">
-                            <p class="footer-meta">A photo anthology / 10 Chapters / 218 Images</p>
+                            <p class="footer-meta">A photo anthology / 11 Chapters / 238 Images</p>
                             <h2 class="footer-title">Mikołaj Paweł Sapek</h2>
                             <p class="footer-subtitle">Portfolio</p>
                         </div>
@@ -320,7 +357,8 @@
         </div>
     </footer>
 
-    <script src="script.js?v=20261005b"></script>
+    <script src="script.js?v=20261223"></script>
+    <script src="denmark.js?v=20261223b"></script>
     
     <!-- Vercel Web Analytics -->
     <script type="module">

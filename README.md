@@ -4,7 +4,7 @@ A minimalist, elegant portfolio website showcasing analog photography collection
 
 ## Overview
 
-This is a personal photography portfolio website featuring **10 albums** with **218 analog photographs** captured during travels across different continents. All photos were shot on film cameras, starting with a Zenit camera inherited from the photographer's grandfather in 2021.
+This is a personal photography portfolio website featuring **11 albums** with **238 photographs** captured during travels across different continents. All photos were shot on film cameras, starting with a Zenit camera inherited from the photographer's grandfather in 2021.
 
 ## Features
 
@@ -17,7 +17,7 @@ This is a personal photography portfolio website featuring **10 albums** with **
 
 ### Navigation & UI
 - **Sticky Navigation Bar** - Appears on scroll with links to About and Menu
-- **Menu Modal** - Grid-based navigation to all 10 albums
+- **Menu Modal** - Grid-based navigation to all 11 albums
 - **About Modal** - Personal story about the photography journey
 - **Album Preview Section** - Hover effects showing album previews
 - **Smooth Scrolling** - Anchor-based navigation with smooth transitions
@@ -87,7 +87,7 @@ Each album features a unique presentation style:
 
 5. **Footer Section**
    - Image with overlay text
-   - Project metadata (10 Chapters / 218 Images)
+   - Project metadata (11 Chapters / 238 Images)
    - Inspiration credit and motivational message
 
 ### Lightbox System
@@ -97,7 +97,7 @@ Each album features a unique presentation style:
 - Supports gallery navigation (where applicable)
 - Caption display
 
-## Albums (10 Chapters / 218 Images)
+## Albums (11 Chapters / 238 Images)
 
 1. **Paris** (6 photos) - `#people`
    - Scroll-based horizontal gallery
@@ -145,6 +145,8 @@ Each album features a unique presentation style:
     - Multi-panel horizontal scrolling gallery
     - Luxury color palette
     - Panel-based layout with intro sections
+
+11. **Denmark** (20 photos) - `#denmark`, letters of a sentence make room for passing photos (`denmark.js`, `denmark.css`)
 
 ## Technologies Used
 
@@ -197,7 +199,7 @@ Portfolio/
 │   └── st,small,507x507-pad,600x600,f8f8f8.png (Maroko)
 │
 ├── random photos/          # Photos for main grid (18 images)
-└── Gemini_Generated_Image_8lvyk68lvyk68lvy (1).png  # Menu icon
+└── Gemini_Generated_Image_8lvyk68lvyk68lvy (1).png  # Former menu icon (unused)
 ```
 
 ## Key JavaScript Functions
@@ -319,7 +321,7 @@ Recommended browsers:
 
 **Mikołaj Paweł Sapek**
 
-A photo anthology / 10 Chapters / 218 Images
+A photo anthology / 11 Chapters / 238 Images
 
 > "In 2021, I pulled my grandfather's old Zenit camera from the closet. The effects, you could say, are below."
 

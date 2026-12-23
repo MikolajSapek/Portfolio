@@ -1,0 +1,54 @@
+/* Denmark album: photos pass between two lines of a sentence and push the
+   letters apart (denmark.js). Each photo opens in the lightbox. */
+.denmark-album { position: relative; z-index: 2; }
+.denmark-track { background: #0a0a0a; }
+.drift-stage { position: relative; container-type: inline-size; background: #0a0a0a; color: #fff; }
+.drift-text {
+    font-weight: 500;
+    /* The height cap keeps pushed letters on screen on a phone held sideways. */
+    font-size: min(9cqi, 11svh);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    text-align: center;
+    white-space: nowrap;
+}
+.drift-line { display: block; width: max-content; margin-inline: auto; }
+.drift-char { display: inline-block; }
+.drift-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.drift-photo { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.drift-photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 3px; }
+.drift-photo:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@container (width >= 48rem) {
+    .drift-text { font-size: min(7.6cqi, 11svh); }
+}
+
+/* Animated version */
+.denmark-track.is-ready { height: 1070vh; height: 1070svh; }
+.is-ready .drift-stage {
+    position: sticky;
+    top: 0;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    height: 100svh;
+    overflow: hidden;
+}
+.is-ready .drift-text {
+    /* Above the photos while letters catch up, but clicks go to the photo. */
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+}
+/* Own layers: without them Chrome leaves thin lines behind a moving photo. */
+.is-ready .drift-photo, .is-ready .drift-char { will-change: transform; }
+.is-ready .drift-photo { position: absolute; top: 0; left: 0; visibility: hidden; }
+
+/* Reduced motion or no JS: the sentence and a plain grid */
+.denmark-track:not(.is-ready) .drift-stage {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+    gap: 12px;
+    padding: 5rem 1rem;
+}
+.denmark-track:not(.is-ready) .drift-text { grid-column: 1 / -1; margin-bottom: 2rem; }
+.denmark-track:not(.is-ready) .drift-photo { aspect-ratio: 3 / 2; }

@@ -130,6 +130,29 @@ body {
     margin-top: -1rem;
 }
 
+/* Signature from mikolajpawelsapek.eu, links to the album list */
+.menu-signature {
+    display: block;
+    width: auto;
+    height: 40px;
+    overflow: visible;
+}
+
+.menu-signature path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+
+@media (max-width: 768px) {
+    .menu-signature {
+        height: 24px;
+    }
+}
+
 /* Main Content */
 .main-content {
     padding-top: 0;
