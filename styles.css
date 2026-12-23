@@ -147,7 +147,7 @@ body {
     vector-effect: non-scaling-stroke;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1199px) {
     .menu-signature {
         height: 24px;
     }

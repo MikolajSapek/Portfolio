@@ -940,16 +940,17 @@ function animatePhotosToGrid() {
 
         // Oblicz docelową pozycję w zależności od kierunku
         // Większe odstępy między zdjęciami w poziomie
-        const extraSpacing = mobile ? MOBILE_THUMB_GAP : 80; // Zwiększony odstęp między zdjęciami (px) - zwiększony z 40 na 80
         const sideMargin = mobile ? 0 : 5; // Minimalny odstęp od krawędzi (px) - zmniejszony z 20 na 5
+        // 80px, a na węższych ekranach tyle, żeby 6 kolumn zmieściło się w siatce
+        const fittingSpacing = (grid.offsetWidth - 2 * sideMargin - photosPerRow * photoSize) / (photosPerRow - 1);
+        const extraSpacing = mobile ? MOBILE_THUMB_GAP : Math.min(80, fittingSpacing);
 
         // Oblicz całkowitą szerokość wszystkich zdjęć z odstępami
         const totalPhotosWidth = photosPerRow * photoSize + (photosPerRow - 1) * extraSpacing;
 
         // Wyśrodkuj zdjęcia z symetrycznymi marginesami po obu stronach
-        // Użyj rzeczywistej szerokości kontenera dla wyśrodkowania (automatycznie dostosowuje się do ekranu)
-        const actualContainerWidth = mobile ? grid.offsetWidth : (container ? container.offsetWidth : gridWidth);
-        const horizontalOffset = (actualContainerWidth - totalPhotosWidth) / 2;
+        // Zdjęcia są pozycjonowane względem siatki, więc środek liczymy z jej szerokości
+        const horizontalOffset = (grid.offsetWidth - totalPhotosWidth) / 2;
         // Użyj mniejszej wartości - zdjęcia bliżej krawędzi, ale zawsze wyśrodkowane
         const finalHorizontalOffset = Math.max(sideMargin, horizontalOffset);
 
